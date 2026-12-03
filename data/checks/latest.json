@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:18:40Z",
+ "generated": "2026-12-03T06:18:12Z",
  "latest": {
   "pravo-tuva|russia/tuva/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1301,
     "source_in_scope": 1301
    },
-   "check_id": "ru-pravo-tuva-20261202T060406Z",
+   "check_id": "ru-pravo-tuva-20261203T060110Z",
    "commits": null,
    "corpus": "russia/tuva/acts",
    "error": null,
-   "finished": "2026-12-02T06:04:46Z",
+   "finished": "2026-12-03T06:01:53Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region17: 1301 law-type documents listed (every page read); 1301 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1301 law-type documents in block region17; newest published 2026-12-01",
    "source": "pravo-tuva",
-   "started": "2026-12-02T06:04:06Z",
+   "started": "2026-12-03T06:01:10Z",
    "unexplained": 0,
    "update": {
     "parts": []
