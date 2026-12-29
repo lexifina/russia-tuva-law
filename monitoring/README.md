@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Tuva Republic only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:11 UTC, Tuva Republic: Official Internet Portal of Legal Information (region17): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:05 UTC, Tuva Republic: Official Internet Portal of Legal Information (region17): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:05](checks/2026-12.md#ru-pravo-tuva-20261229t150556z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:06](checks/2026-12.md#ru-pravo-tuva-20261229t140601z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:05](checks/2026-12.md#ru-pravo-tuva-20261229t130551z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:08](checks/2026-12.md#ru-pravo-tuva-20261229t120806z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:05](checks/2026-12.md#ru-pravo-tuva-20261229t110551z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:05](checks/2026-12.md#ru-pravo-tuva-20261229t100548z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:05](checks/2026-12.md#ru-pravo-tuva-20261229t080546z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:12](checks/2026-12.md#ru-pravo-tuva-20261229t051207z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:11](checks/2026-12.md#ru-pravo-tuva-20261226t211104z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:06](checks/2026-12.md#ru-pravo-tuva-20261223t080637z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:12](checks/2026-12.md#ru-pravo-tuva-20261223t051223z) | pravo-tuva | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +128,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:04](checks/2026-12.md#ru-pravo-tuva-20261202t060406z) | pravo-tuva | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 06:16](checks/2026-12.md#ru-pravo-tuva-20261201t061608z) | pravo-tuva | 10 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-tuva-law/compare/79d6de56b9a4...2c84eda483c6) |
 | [2026-11-30 06:03](checks/2026-11.md#ru-pravo-tuva-20261130t060302z) | pravo-tuva | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 06:04](checks/2026-11.md#ru-pravo-tuva-20261129t060434z) | pravo-tuva | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 06:10](checks/2026-11.md#ru-pravo-tuva-20261128t061004z) | pravo-tuva | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-27 05:58](checks/2026-11.md#ru-pravo-tuva-20261127t055816z) | pravo-tuva | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
